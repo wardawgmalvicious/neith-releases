@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <!-- Beside html: false and escapeHtml, as the app's CSP stands beside them: no script but the page's own. -->
+    <meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; base-uri 'none'" />
+    <title>Neith</title>
+    <script type="module" crossorigin src="./assets/index-D0KH2X8G.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/dist-MS_jPyXO.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-eLsTb2Ef.css">
+  </head>
+
+  <body>
+    <header class="pane-header">
+      <button id="open" class="viewer-open">Open a file</button>
+      <input id="picker" type="file" hidden />
+      <span id="name" class="viewer-name"></span>
+    </header>
+    <div id="empty" class="empty">
+      <p>Open a file, or drop one on the page, to see it as Neith's preview shows it.</p>
+    </div>
+    <div id="error" class="error" role="alert" hidden></div>
+    <article id="preview" class="preview" hidden></article>
+  </body>
+</html>
