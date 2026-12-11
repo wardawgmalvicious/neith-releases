@@ -52,6 +52,18 @@ document, offers **Open in default app**, as a file's right-click menu
 does. It opens only what Windows takes for a picture, a sound, a video
 or a document, never a program, a shortcut or a script.
 
+## Try it in a browser
+
+The [web viewer](https://wardawgmalvicious.github.io/neith-releases/)
+shows one file as Neith's preview does, with nothing to install: choose
+**Open a file**, or drop one on the page. It takes the text files of
+[What it opens](#what-it-opens), up to 20 MB, but no pictures or PDFs,
+and has no editor or folder list. Each release here updates it.
+
+The file is read in your browser and sent nowhere. Images a markdown
+file embeds from the web load from their hosts, and its links open in a
+new tab.
+
 ## Install
 
 1. Open the [latest release](https://github.com/wardawgmalvicious/neith-releases/releases/latest)
